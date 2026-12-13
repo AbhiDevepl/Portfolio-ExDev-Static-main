@@ -462,7 +462,7 @@ onBeforeUnmount(() => {
 .srv-page {
   --srv-heading: #fafafa;
   --srv-body: #a1a1aa;
-  --srv-muted: #71717a;
+  --srv-muted: #8e8e98;
   --srv-border: rgba(39, 39, 42, 0.8);
   --srv-border-hover: #3f3f46;
   --srv-card-bg: rgba(24, 24, 27, 0.4);
